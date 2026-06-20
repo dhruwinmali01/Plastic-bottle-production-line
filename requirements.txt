@@ -1,0 +1,2 @@
+matplotlib==3.11.0
+influxdb-client==1.50.0
